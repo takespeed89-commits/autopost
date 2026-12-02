@@ -4,5 +4,11 @@
   "theme": "英語・PCスキャン",
   "x": {
     "text": "How many plugins are actually installed on your PC?\n\nPlugRig Connect scans your machine and finds the ones missing from your collection. Windows for now, the Mac version is in testing. #musicproduction"
+  },
+  "result": {
+    "x": {
+      "status": "no-key",
+      "note": "鍵（PLUGRIG_X_*）が未設定"
+    }
   }
 }
