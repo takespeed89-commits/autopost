@@ -9,5 +9,11 @@
       "media/20261206-plugrig-2.jpg",
       "media/20261206-plugrig-3.jpg"
     ]
+  },
+  "result": {
+    "x": {
+      "status": "no-key",
+      "note": "鍵（PLUGRIG_X_*）が未設定"
+    }
   }
 }
