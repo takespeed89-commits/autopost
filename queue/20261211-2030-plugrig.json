@@ -1,0 +1,13 @@
+{
+  "account": "plugrig",
+  "at": "2026-12-11T20:30:00+09:00",
+  "theme": "購入メールを貼って記録",
+  "x": {
+    "text": "年末の片づけのついでに、プラグインの購入メールも整理しませんか。\n\nPlugRig は、購入メールやスクショを貼るとAIが読み取って、購入日・購入先・金額を登録します。無料プランから使えます。\nhttps://plugrig.app",
+    "images": [
+      "media/20261211-plugrig-1.jpg",
+      "media/20261211-plugrig-2.jpg",
+      "media/20261211-plugrig-3.jpg"
+    ]
+  }
+}

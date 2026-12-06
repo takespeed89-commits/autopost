@@ -1,0 +1,8 @@
+{
+  "account": "plugrig",
+  "at": "2026-12-12T20:30:00+09:00",
+  "theme": "英語・Claude連携（MCP）",
+  "x": {
+    "text": "Ask Claude about your own plugin collection.\n\nPlugRig connects to Claude via MCP, so you can look up what you own and where you bought it in plain words. It's read-only, so your records stay as they are. Available on paid plans.\n\nLink in profile."
+  }
+}
