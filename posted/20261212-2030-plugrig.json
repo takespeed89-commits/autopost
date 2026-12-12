@@ -4,5 +4,11 @@
   "theme": "英語・Claude連携（MCP）",
   "x": {
     "text": "Ask Claude about your own plugin collection.\n\nPlugRig connects to Claude via MCP, so you can look up what you own and where you bought it in plain words. It's read-only, so your records stay as they are. Available on paid plans.\n\nLink in profile."
+  },
+  "result": {
+    "x": {
+      "status": "no-key",
+      "note": "鍵（PLUGRIG_X_*）が未設定"
+    }
   }
 }
