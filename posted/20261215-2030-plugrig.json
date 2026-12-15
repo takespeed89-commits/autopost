@@ -4,5 +4,11 @@
   "theme": "英語・セール前に手持ちを確認",
   "x": {
     "text": "Shopping the holiday sales? Check what you already own before you check out.\n\nPlugRig compares a sale or bundle with your collection and tells you what you already have and where they overlap.\n\nLink in profile. #musicproduction"
+  },
+  "result": {
+    "x": {
+      "status": "no-key",
+      "note": "鍵（PLUGRIG_X_*）が未設定"
+    }
   }
 }
