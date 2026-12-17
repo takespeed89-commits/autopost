@@ -4,5 +4,11 @@
   "theme": "PCスキャンで登録漏れ",
   "x": {
     "text": "PCに入っているプラグインと、記録しているプラグイン。数は合っていますか。\n\n専用アプリ「PlugRig Connect」でPCをスキャンすると、登録漏れが見つかります（Windows。Mac版は試験中）。 #DTM"
+  },
+  "result": {
+    "x": {
+      "status": "no-key",
+      "note": "鍵（PLUGRIG_X_*）が未設定"
+    }
   }
 }
