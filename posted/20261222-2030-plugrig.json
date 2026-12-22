@@ -4,5 +4,11 @@
   "theme": "英語・持っているプラグインの本数",
   "x": {
     "text": "Quick question: how many plugins do you own?\n\nNot a guess. The real number.\n\nPlugRig Connect scans your PC and finds the plugins you haven't logged yet (Windows; the Mac version is in testing).\n\nLink in profile."
+  },
+  "result": {
+    "x": {
+      "status": "no-key",
+      "note": "鍵（PLUGRIG_X_*）が未設定"
+    }
   }
 }
