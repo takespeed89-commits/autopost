@@ -4,5 +4,11 @@
   "theme": "英語・入れ直しのときの購入先",
   "x": {
     "text": "Do you know where to re-download all your plugins?\n\nWhen it's time to reinstall, the hard part is remembering where you bought each one. PlugRig keeps the store, date, and price for every plugin, so you know which account to log in to. #musicproduction"
+  },
+  "result": {
+    "x": {
+      "status": "no-key",
+      "note": "鍵（PLUGRIG_X_*）が未設定"
+    }
   }
 }
