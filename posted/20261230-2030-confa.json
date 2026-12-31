@@ -13,8 +13,8 @@
   },
   "result": {
     "instagram": {
-      "tries": 1,
-      "lastError": "Instagram 500 {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A58I_OhR3cgQHbyst7nbwLQ\"}"
+      "id": "18112676858357636",
+      "postedAt": "2026-12-31T03:00:21.853Z"
     }
   }
 }
